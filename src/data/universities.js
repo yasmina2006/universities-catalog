@@ -850,10 +850,10 @@ export const UNIVERSITIES = [
     description:
       'Университет высшей лиги на живописном острове Сямынь с мягким субтропическим климатом, сильной экономикой и международными связями.',
     photos: [
-      { key: 'building', label: 'Главный корпус', src: '/images/xmu/building.jpg' },
-      { key: 'campus', label: 'Кампус', src: '/images/xmu/campus.jpg' },
-      { key: 'city', label: 'Город', src: '/images/xmu/city.png' },
-      { key: 'dorm', label: 'Общежитие', src: '/images/xmu/dorm.jpg' },
+      { key: 'building', label: 'Главный корпус', src: '/images/xmu/building.jpeg' },
+      { key: 'campus', label: 'Кампус', src: '/images/xmu/campus.jpeg' },
+      { key: 'city', label: 'Город', src: '/images/xmu/city.jpeg' },
+      { key: 'dorm', label: 'Общежитие', src: '/images/xmu/dorm.png' },
     ],
   },
   {
@@ -894,10 +894,10 @@ export const UNIVERSITIES = [
     description:
       'Профильный университет иностранных языков и международной экономики в Гуанчжоу с очень сильной языковой средой.',
     photos: [
-      { key: 'building', label: 'Главный корпус', src: '/images/gdufs/building.jpg' },
+      { key: 'building', label: 'Главный корпус', src: '/images/gdufs/building.jpeg' },
       { key: 'campus', label: 'Кампус', src: '/images/gdufs/campus.jpeg' },
       { key: 'city', label: 'Город', src: '/images/gdufs/city.jpg' },
-      { key: 'dorm', label: 'Общежитие', src: '/images/gdufs/dorm.jpg' },
+      { key: 'dorm', label: 'Общежитие', src: '/images/gdufs/dorm.jpeg' },
     ],
   },
   {
@@ -939,9 +939,9 @@ export const UNIVERSITIES = [
       'Крупный гуманитарный университет в Гуанчжоу с низким контрактом (~$2 900/год) и развитым студенческим городком.',
     photos: [
       { key: 'building', label: 'Главный корпус', src: '/images/scnu/building.jpg' },
-      { key: 'campus', label: 'Кампус', src: '/images/scnu/campus.jpg' },
-      { key: 'city', label: 'Город', src: '/images/scnu/city.jpg' },
-      { key: 'dorm', label: 'Общежитие', src: '/images/scnu/dorm.jpg' },
+      { key: 'campus', label: 'Кампус', src: '/images/scnu/campus.webp' },
+      { key: 'city', label: 'Город', src: '/images/scnu/city.webp' },
+      { key: 'dorm', label: 'Общежитие', src: '/images/scnu/dorm.png' },
     ],
   },
   {
@@ -982,10 +982,10 @@ export const UNIVERSITIES = [
     description:
       'Крупный классический университет в Чунцине с парковым кампусом, доступным контрактом и недорогим бытом.',
     photos: [
-      { key: 'building', label: 'Главный корпус', src: '/images/swu/building.webp' },
-      { key: 'campus', label: 'Кампус', src: '/images/swu/campus.webp' },
-      { key: 'city', label: 'Город', src: '/images/swu/city.webp' },
-      { key: 'dorm', label: 'Общежитие', src: '/images/swu/dorm.png' },
+      { key: 'building', label: 'Главный корпус', src: '/images/swu/building.jpg' },
+      { key: 'campus', label: 'Кампус', src: '/images/swu/campus.jpg' },
+      { key: 'city', label: 'Город', src: '/images/swu/city.jpg' },
+      { key: 'dorm', label: 'Общежитие', src: '/images/swu/dorm.jpg' },
     ],
   },
   {
@@ -1026,9 +1026,9 @@ export const UNIVERSITIES = [
     description:
       'Один из самых уважаемых классических вузов Китая (альма-матер Чжоу Эньлая) в приморском Тяньцзине рядом с Пекином.',
     photos: [
-      { key: 'building', label: 'Главный корпус', src: '/images/nku/building.jpg' },
-      { key: 'campus', label: 'Кампус', src: '/images/nku/campus.jpg' },
-      { key: 'city', label: 'Город', src: '/images/nku/city.jpg' },
+      { key: 'building', label: 'Главный корпус', src: '/images/nku/building.png' },
+      { key: 'campus', label: 'Кампус', src: '/images/nku/campus.jpeg' },
+      { key: 'city', label: 'Город', src: '/images/nku/city.jpeg' },
       { key: 'dorm', label: 'Общежитие', src: '/images/nku/dorm.jpg' },
     ],
   },
@@ -1120,10 +1120,10 @@ export const UNIVERSITIES = [
     description:
       'Один из трёх сильнейших университетов Китая в живописном Ханчжоу. Подходит как амбициозная цель под стипендию.',
     photos: [
-      { key: 'building', label: 'Главный корпус', src: '/images/zju/building.jpg' },
+      { key: 'building', label: 'Главный корпус', src: '/images/zju/building.jpeg' },
       { key: 'campus', label: 'Кампус', src: '/images/zju/campus.jpg' },
-      { key: 'city', label: 'Город', src: '/images/zju/city.jpg' },
-      { key: 'dorm', label: 'Общежитие', src: '/images/zju/dorm.jpg' },
+      { key: 'city', label: 'Город', src: '/images/zju/city.jpeg' },
+      { key: 'dorm', label: 'Общежитие', src: '/images/zju/dorm.jpeg' },
     ],
   },
   {
@@ -1164,10 +1164,10 @@ export const UNIVERSITIES = [
     description:
       'Динамичный университет в Шанхае с сильной школой кино, медиа и бизнеса и относительно доступным для мегаполиса контрактом.',
     photos: [
-      { key: 'building', label: 'Главный корпус', src: '/images/shu/building.png' },
-      { key: 'campus', label: 'Кампус', src: '/images/shu/campus.jpg' },
-      { key: 'city', label: 'Город', src: '/images/shu/city.jpg' },
-      { key: 'dorm', label: 'Общежитие', src: '/images/shu/dorm.jpg' },
+      { key: 'building', label: 'Главный корпус', src: '/images/shu/building.jpg' },
+      { key: 'campus', label: 'Кампус', src: '/images/shu/campus.jpeg' },
+      { key: 'city', label: 'Город', src: '/images/shu/city.webp' },
+      { key: 'dorm', label: 'Общежитие', src: '/images/shu/dorm.jpeg' },
     ],
   },
   {
@@ -1208,8 +1208,8 @@ export const UNIVERSITIES = [
     description:
       'Один из крупнейших университетов Китая (Проект 985) в Чанчуне с сильной школой права и международных отношений и самым низким бюджетом на быт.',
     photos: [
-      { key: 'building', label: 'Главный корпус', src: '/images/jlu/building.jpg' },
-      { key: 'campus', label: 'Кампус', src: '/images/jlu/campus.webp' },
+      { key: 'building', label: 'Главный корпус', src: '/images/jlu/building.jpeg' },
+      { key: 'campus', label: 'Кампус', src: '/images/jlu/campus.jpg' },
       { key: 'city', label: 'Город', src: '/images/jlu/city.jpg' },
       { key: 'dorm', label: 'Общежитие', src: '/images/jlu/dorm.jpg' },
     ],
@@ -1254,8 +1254,8 @@ export const UNIVERSITIES = [
     photos: [
       { key: 'building', label: 'Главный корпус', src: '/images/dufl/building.jpg' },
       { key: 'campus', label: 'Кампус', src: '/images/dufl/campus.jpg' },
-      { key: 'city', label: 'Город', src: '/images/dufl/city.jpg' },
-      { key: 'dorm', label: 'Общежитие', src: '/images/dufl/dorm.jpg' },
+      { key: 'city', label: 'Город', src: '/images/dufl/city.jpeg' },
+      { key: 'dorm', label: 'Общежитие', src: '/images/dufl/dorm.jpeg' },
     ],
   },
   {
@@ -1296,10 +1296,10 @@ export const UNIVERSITIES = [
     description:
       'Ведущий языковой и гуманитарный университет северо-западного Китая в Сиане — исторической отправной точке Шёлкового пути.',
     photos: [
-      { key: 'building', label: 'Главный корпус', src: '/images/xisu/building.jpg' },
-      { key: 'campus', label: 'Кампус', src: '/images/xisu/campus.png' },
-      { key: 'city', label: 'Город', src: '/images/xisu/city.jpg' },
-      { key: 'dorm', label: 'Общежитие', src: '/images/xisu/dorm.jpg' },
+      { key: 'building', label: 'Главный корпус', src: '/images/xisu/building.jpeg' },
+      { key: 'campus', label: 'Кампус', src: '/images/xisu/campus.jpeg' },
+      { key: 'city', label: 'Город', src: '/images/xisu/city.jpeg' },
+      { key: 'dorm', label: 'Общежитие', src: '/images/xisu/dorm.jpeg' },
     ],
   },
   {
@@ -1340,8 +1340,8 @@ export const UNIVERSITIES = [
     description:
       'Исторический университет в Сучжоу — городе каналов, шёлка и классических садов неподалёку от Шанхая.',
     photos: [
-      { key: 'building', label: 'Главный корпус', src: '/images/suda/building.jpg' },
-      { key: 'campus', label: 'Кампус', src: '/images/suda/campus.jpg' },
+      { key: 'building', label: 'Главный корпус', src: '/images/suda/building.jpeg' },
+      { key: 'campus', label: 'Кампус', src: '/images/suda/campus.jpeg' },
       { key: 'city', label: 'Город', src: '/images/suda/city.jpg' },
       { key: 'dorm', label: 'Общежитие', src: '/images/suda/dorm.jpg' },
     ],
@@ -1384,10 +1384,10 @@ export const UNIVERSITIES = [
     description:
       'Крупный государственный университет уровня «Проект 985» в Ланьчжоу с невысоким бюджетом на повседневную жизнь.',
     photos: [
-      { key: 'building', label: 'Главный корпус', src: '/images/lzu/building.jpg' },
+      { key: 'building', label: 'Главный корпус', src: '/images/lzu/building.jpeg' },
       { key: 'campus', label: 'Кампус', src: '/images/lzu/campus.webp' },
       { key: 'city', label: 'Город', src: '/images/lzu/city.jpg' },
-      { key: 'dorm', label: 'Общежитие', src: '/images/lzu/dorm.jpg' },
+      { key: 'dorm', label: 'Общежитие', src: '/images/lzu/dorm.jpeg' },
     ],
   },
 ];
